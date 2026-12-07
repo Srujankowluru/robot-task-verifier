@@ -1,28 +1,60 @@
 # Robot task verifier
 
-**Cite these numbers.** On the original 16 drawings: classical 16/16, direct Qwen2.5-VL 12/16, grounded 14/16. Classical is given the paint colours, so 16/16 is not a fair comparison. On 10 harder drawings, grounded scored 8/10. On 12 held-out three-frame sequences, a two-prompt check scored 9/12 with 1 false success. That run does not validate temporal reasoning. This project does not control a robot.
+<p align="center">
+  <strong>Can a vision-language model verify that a manipulation task is complete?</strong><br/>
+  <em>Image-based verification · controlled scenes · held-out sequences · DROID frame study</em>
+</p>
 
 ![Held-out sequences, including a false success](docs/figures/sequences.png)
 
-The score charts, the false-success count, and the original drawings are in [docs/results.md](docs/results.md).
+## Interview snapshot
 
-Checks whether one image shows a finished pick-and-place style task. It does not control a robot.
+This project compares a classical colour-based checker with direct and two-stage Qwen2.5-VL prompts. The evaluations are intentionally kept separate because their labels and difficulty differ.
 
-There are three different evaluations, and they are not interchangeable.
+| Evaluation set | Classical | Direct VLM | Grounded VLM |
+| --- | ---: | ---: | ---: |
+| Original 16 controlled drawings | **16/16** | 12/16 | 14/16 |
+| 10 harder generated drawings | 7/10 | 7/10 | **8/10** |
+| 100 DROID frames vs episode reward | — | 24/100 | 31/100 |
 
-**Controlled simulation, original 16.** Pillow drawings of two filled rectangles and one circle. The frozen file `results/verification.json` records classical 16/16, direct `qwen2.5vl:7b` 12/16, and grounded 14/16. Direct predicted false on every scene (TP 0, TN 12, FP 0, FN 4). Grounded was TP 2, TN 12, FP 0, FN 2. Several files are the same pixels with different instructions. Classical is given the paint colours, so 16/16 is not a fair comparison with the vision model.
+The classical checker receives the exact paint colours used to generate the controlled scenes, so its 16/16 result is **not a fair model-vs-model comparison**. DROID reward labels are not the same as visual evidence that a task is complete.
 
-**Controlled simulation, new 10.** Separate files in `data/controlled`, seed 20261205, including partial placement, occlusion, two objects, a colour distractor, and an outline. On 2026-12-05, with the original prompts: classical 7/10, direct 7/10, grounded 8/10. `results/runs/controlled.json`.
+## Verification flow
 
-**DROID recordings.** 100 last exterior frames from the public LeRobot `droid_100` set. The frozen scores use the episode reward, not a visual review: 81 reward successes and 19 reward failures; direct 24/100; grounded 31/100. All 19 reward failures have an empty task string, and 54 of the 100 tasks are empty. A reward of 1 does not mean the task is visible in that frame. A hand review of 8 frames is in `data/reviews/droid_manual.json`. Six of them were scored: direct 4/6, grounded 3/6. Two frames were left uncertain and were not scored. `results/runs/droid-manual.json`.
+```mermaid
+flowchart TD
+  A[Instruction + image] --> B[Choose verification method]
+  B --> C[Classical colour geometry]
+  B --> D[Direct Qwen2.5-VL verdict]
+  B --> E[Grounded two-prompt VLM]
+  E --> F[Describe visible objects and relations]
+  F --> G[Judge completion from description]
+  C --> H[Normalize verdict]
+  D --> H
+  G --> H
+  H --> I{Explicit complete?}
+  I -->|Yes| J[Success]
+  I -->|No| K[Failure]
+  I -->|Unclear or invalid| L[Uncertain]
+```
 
-**Physical robot experiment.** None. The DROID frames were recorded by other robots and published in that dataset.
+The grounded method is a second prompt to the same VLM, not an independent detector. Uncertain is not counted as success.
 
-## Limits
+## Held-out temporal evaluation
 
-Colour verification fails when a second blob of the same colour moves the centroid or the bounding box, and when the object is covered. The vision model often says a scene is unfinished, including some scenes that meet the geometric rule and some DROID frames that really do not show the task. One frame cannot show that a drawer was closed if the drawer is outside the image. The model returns text, not a confidence score. Grounded means a second question to the same model, not a detector.
+| Method on the same 12 held-out three-frame sequences | Correct | False successes |
+| --- | ---: | ---: |
+| Final frame only | 6/12 | 0 |
+| One request with all three frames | 5/12 | 7 |
+| Two prompts over the same three frames | **9/12** | **1** |
 
-## Run
+The two-prompt method improved accuracy on this small held-out set but still produced a false success and never returned `uncertain`. This experiment does **not** validate temporal reasoning.
+
+## DROID study
+
+The frozen reward comparison covers 100 last exterior frames: direct VLM agreed with the episode reward on 24/100; grounded VLM on 31/100. Reward labels do not establish that the task is visible in the final frame. A separate manual visual review contains six scored frames (direct 4/6, grounded 3/6) and two uncertain, unscored frames: [manual review results](results/runs/droid-manual.json). The original DROID image files are external and are not included in this repository.
+
+## Run locally
 
 ```bash
 python3 -m venv .venv
@@ -31,20 +63,17 @@ PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/pytest -q
 .venv/bin/python -m verify classical
 .venv/bin/python -m verify controlled
 .venv/bin/python -m verify review
+.venv/bin/python -m verify temporal
 ```
 
-`controlled` and `review` need Ollama with `qwen2.5vl:7b` (Q4_K_M). Do not keep that model and `qwen2.5:7b-instruct` loaded together on an 8 GB GPU. Commands refuse to write `results/verification.json`, `results/baseline/`, or any results file that already exists.
+The model-backed commands need Ollama with `qwen2.5vl:7b` (Q4_K_M). The generated controlled scenes are created at runtime by `build_controlled` in `src/verify/controlled.py`; they are not checked-in source images. The 24 temporal sequence images are in `data/sequences/`.
 
-The frozen verification file is sha256 `770e40d9c21dc9c303aaec4dae2725e340517edecf79dfbe91f85aacf4d23546`.
+## Limits
 
-## V2 ordered frames
+- No physical robot experiment was performed; this repository does not send robot commands.
+- The classical checker uses known synthetic paint colours and geometric rules.
+- A single final frame cannot prove an action occurred if the relevant object or region is outside the camera view.
+- The VLM returns a text verdict, not a calibrated confidence score.
+- Grounded verification re-prompts the same model; it does not add an independent perception system.
 
-`python -m verify temporal` builds 24 new sequences in `data/sequences`, 12 development and 12 held-out, with the labels fixed in `src/verify/sequences.py` before the model is asked. Each sequence is three 320×240 frames. The same sequences are scored three ways with `qwen2.5vl:7b` Q4_K_M. The file is `results/runs/v2/temporal.json`.
-
-On the 12 held-out sequences the final frame alone was correct 6 times and never said success, including when the circle ended inside the named bin. The model called the circle a circle rather than the block in the instruction. One request with all three frames was correct 5 times and produced 7 false successes. A second prompt over the same frames was correct 9 times, with 1 false success. That second prompt raises accuracy. It does not reduce false success, and the model never returned `uncertain`. This run does not validate temporal reasoning.
-
-The original 16, the later 10, and the DROID reward comparison are unchanged. There is still no robot control and no separate object detector.
-
-Pytest after the sequence tests: 9 passed. Pytest does not call Ollama.
-
-More detail: `analysis/architecture_audit.md`, `analysis/simulation_evaluation.md`, `analysis/droid_evaluation.md`, `analysis/failure_analysis.md`, and `docs/architecture.md`.
+See [architecture](docs/architecture.md), [results and failure examples](docs/results.md), and the sequence labels in [src/verify/sequences.py](src/verify/sequences.py).
