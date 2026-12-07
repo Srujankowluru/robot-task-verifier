@@ -1,5 +1,7 @@
 # Robot task verifier
 
+![Tests](https://github.com/Srujankowluru/robot-task-verifier/actions/workflows/tests.yml/badge.svg)
+
 <p align="center">
   <strong>Can a vision-language model verify that a manipulation task is complete?</strong><br/>
   <em>Image-based verification · controlled scenes · held-out sequences · DROID frame study</em>
