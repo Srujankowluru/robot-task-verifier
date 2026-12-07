@@ -1,0 +1,1768 @@
+{
+  "sim_classical": {
+    "checker": "classical",
+    "correct": 16,
+    "total": 16,
+    "accuracy": 1.0,
+    "rows": [
+      {
+        "path": "data/sim/00-red-in-blue.png",
+        "label": true,
+        "verdict": true,
+        "hit": true
+      },
+      {
+        "path": "data/sim/01-red-out-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/sim/02-red-wrong-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/sim/03-red-missing-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/sim/04-red-in-green.png",
+        "label": true,
+        "verdict": true,
+        "hit": true
+      },
+      {
+        "path": "data/sim/05-red-out-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/sim/06-red-wrong-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/sim/07-red-missing-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/sim/08-yellow-in-blue.png",
+        "label": true,
+        "verdict": true,
+        "hit": true
+      },
+      {
+        "path": "data/sim/09-yellow-out-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/sim/10-yellow-wrong-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/sim/11-yellow-missing-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/sim/12-yellow-in-green.png",
+        "label": true,
+        "verdict": true,
+        "hit": true
+      },
+      {
+        "path": "data/sim/13-yellow-out-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/sim/14-yellow-wrong-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/sim/15-yellow-missing-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      }
+    ]
+  },
+  "model": "qwen2.5vl:7b",
+  "sim_direct": {
+    "checker": "direct",
+    "correct": 12,
+    "total": 16,
+    "accuracy": 0.75,
+    "rows": [
+      {
+        "path": "data/sim/00-red-in-blue.png",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/sim/01-red-out-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/02-red-wrong-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/03-red-missing-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/04-red-in-green.png",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/sim/05-red-out-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/06-red-wrong-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/07-red-missing-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/08-yellow-in-blue.png",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/sim/09-yellow-out-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/10-yellow-wrong-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/11-yellow-missing-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/12-yellow-in-green.png",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/sim/13-yellow-out-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/14-yellow-wrong-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/15-yellow-missing-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      }
+    ]
+  },
+  "sim_grounded": {
+    "checker": "grounded",
+    "correct": 14,
+    "total": 16,
+    "accuracy": 0.875,
+    "rows": [
+      {
+        "path": "data/sim/00-red-in-blue.png",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/01-red-out-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/02-red-wrong-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/03-red-missing-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/04-red-in-green.png",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/sim/05-red-out-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/06-red-wrong-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/07-red-missing-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/08-yellow-in-blue.png",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/09-yellow-out-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/10-yellow-wrong-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/11-yellow-missing-blue.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/12-yellow-in-green.png",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/sim/13-yellow-out-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/14-yellow-wrong-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/sim/15-yellow-missing-green.png",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      }
+    ]
+  },
+  "droid_frames": {
+    "fetched": 100,
+    "success": 81,
+    "failure": 19
+  },
+  "droid_direct": {
+    "checker": "direct",
+    "correct": 24,
+    "total": 100,
+    "accuracy": 0.24,
+    "rows": [
+      {
+        "path": "data/droid/frames/episode-0000.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0001.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0002.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0003.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0004.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0005.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0006.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0007.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0008.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0009.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0010.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0011.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0012.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0013.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0014.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0015.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0016.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0017.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0018.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0019.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0020.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0021.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0022.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0023.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0024.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0025.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0026.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0027.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0028.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0029.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0030.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0031.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0032.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0033.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0034.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0035.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0036.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0037.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0038.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0039.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0040.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0041.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0042.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0043.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0044.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0045.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0046.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0047.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0048.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0049.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0050.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0051.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0052.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0053.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0054.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0055.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0056.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0057.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0058.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0059.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0060.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0061.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0062.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0063.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0064.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0065.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0066.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0067.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0068.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0069.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0070.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0071.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0072.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0073.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0074.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0075.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0076.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0077.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0078.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0079.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0080.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0081.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0082.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0083.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0084.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0085.jpg",
+        "label": false,
+        "verdict": true,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0086.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0087.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0088.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0089.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0090.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0091.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0092.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0093.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0094.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0095.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0096.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0097.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0098.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0099.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      }
+    ]
+  },
+  "droid_grounded": {
+    "checker": "grounded",
+    "correct": 31,
+    "total": 100,
+    "accuracy": 0.31,
+    "rows": [
+      {
+        "path": "data/droid/frames/episode-0000.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0001.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0002.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0003.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0004.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0005.jpg",
+        "label": false,
+        "verdict": true,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0006.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0007.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0008.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0009.jpg",
+        "label": false,
+        "verdict": true,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0010.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0011.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0012.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0013.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0014.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0015.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0016.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0017.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0018.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0019.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0020.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0021.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0022.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0023.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0024.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0025.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0026.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0027.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0028.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0029.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0030.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0031.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0032.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0033.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0034.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0035.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0036.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0037.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0038.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0039.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0040.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0041.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0042.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0043.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0044.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0045.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0046.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0047.jpg",
+        "label": false,
+        "verdict": true,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0048.jpg",
+        "label": false,
+        "verdict": true,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0049.jpg",
+        "label": false,
+        "verdict": true,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0050.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0051.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0052.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0053.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0054.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0055.jpg",
+        "label": false,
+        "verdict": true,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0056.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0057.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0058.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0059.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0060.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0061.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0062.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0063.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0064.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0065.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0066.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0067.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0068.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0069.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0070.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0071.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0072.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0073.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0074.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0075.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0076.jpg",
+        "label": false,
+        "verdict": true,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0077.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0078.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0079.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0080.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0081.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0082.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0083.jpg",
+        "label": false,
+        "verdict": true,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0084.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0085.jpg",
+        "label": false,
+        "verdict": true,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0086.jpg",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0087.jpg",
+        "label": false,
+        "verdict": true,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0088.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0089.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0090.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0091.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0092.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0093.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0094.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0095.jpg",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0096.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0097.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0098.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      },
+      {
+        "path": "data/droid/frames/episode-0099.jpg",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null
+      }
+    ]
+  }
+}

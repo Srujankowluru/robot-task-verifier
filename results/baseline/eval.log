@@ -1,0 +1,265 @@
+direct   fail Put the red block in the blue bin. -> False
+direct   ok   Put the red block in the blue bin. -> False
+direct   ok   Put the red block in the blue bin. -> False
+direct   ok   Put the red block in the blue bin. -> False
+direct   fail Put the red block in the green bin. -> False
+direct   ok   Put the red block in the green bin. -> False
+direct   ok   Put the red block in the green bin. -> False
+direct   ok   Put the red block in the green bin. -> False
+direct   fail Put the yellow block in the blue bin. -> False
+direct   ok   Put the yellow block in the blue bin. -> False
+direct   ok   Put the yellow block in the blue bin. -> False
+direct   ok   Put the yellow block in the blue bin. -> False
+direct   fail Put the yellow block in the green bin. -> False
+direct   ok   Put the yellow block in the green bin. -> False
+direct   ok   Put the yellow block in the green bin. -> False
+direct   ok   Put the yellow block in the green bin. -> False
+grounded ok   Put the red block in the blue bin. -> True
+grounded ok   Put the red block in the blue bin. -> False
+grounded ok   Put the red block in the blue bin. -> False
+grounded ok   Put the red block in the blue bin. -> False
+grounded fail Put the red block in the green bin. -> False
+grounded ok   Put the red block in the green bin. -> False
+grounded ok   Put the red block in the green bin. -> False
+grounded ok   Put the red block in the green bin. -> False
+grounded ok   Put the yellow block in the blue bin. -> True
+grounded ok   Put the yellow block in the blue bin. -> False
+grounded ok   Put the yellow block in the blue bin. -> False
+grounded ok   Put the yellow block in the blue bin. -> False
+grounded fail Put the yellow block in the green bin. -> False
+grounded ok   Put the yellow block in the green bin. -> False
+grounded ok   Put the yellow block in the green bin. -> False
+grounded ok   Put the yellow block in the green bin. -> False
+direct   fail Put the marker in the pot -> False
+direct   fail Put the candy bar on the left side of the first shelf -> False
+direct   fail Put one green sachet in the grey bowl. -> False
+direct   fail Place the pack of doritos inside the sink -> False
+direct   fail Move the sharpie to the table -> False
+direct   ok    -> False
+direct   fail Take the pen out of the bowl and place it on the table -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   ok    -> False
+direct   fail Move the pan to the right. -> False
+direct   ok   Move the glass to the second row in the dishwasher -> True
+direct   fail Pick up the lid from the table and put it on the pot -> False
+direct   fail Pick up the black object from the striped towel and place it on the white sheet of paper on the right -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   ok    -> False
+direct   fail  -> False
+direct   ok   Slide the black lid off -> True
+direct   fail Put the orange rubber duck into the pot -> False
+direct   fail Use the duster to wipe the whiteboard -> False
+direct   fail Turn off the left light switch -> False
+direct   fail Put the tissues in the rubbish bin. -> False
+direct   fail Put the middle fork in the middle section of the white object -> False
+direct   fail Put the  cable in the storage box -> False
+direct   fail Put the bread in the toaster -> False
+direct   fail Put the white book on top of the tissue box. -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   ok    -> True
+direct   fail Move the vaseline closer to the mirror -> False
+direct   fail Put the towel on the bottle to the right -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   ok    -> True
+direct   fail Take two folded white cloths out of the white box on the left -> False
+direct   fail Put the objects on the table into the cardboard box -> False
+direct   ok    -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   ok    -> False
+direct   ok    -> False
+direct   ok    -> False
+direct   fail Put the towel on the table into the box -> False
+direct   fail  -> False
+direct   fail Turn the tap on and off and put the spoon in the dishes tray -> False
+direct   fail Pick up the computer mouse and put it in the microwave -> False
+direct   fail Put the marker inside the cup -> False
+direct   ok    -> False
+direct   fail Pick up the white towel and put it in the basket , pick up the marker and put it in the cup, then, pick up the yellow towel and put it in the basket, and finally pick up the masking tape and put it in the cup -> False
+direct   fail Press a button on the keyboard -> False
+direct   fail  -> False
+direct   ok    -> False
+direct   fail Put the green block in the bowl -> False
+direct   ok    -> False
+direct   fail  -> False
+direct   ok    -> True
+direct   fail  -> False
+direct   ok    -> False
+direct   fail Put the orange toy into the wooden box -> False
+direct   ok    -> False
+direct   fail Take the lid off the smaller pot -> False
+direct   fail Move the orange objects from the pullout table to the desk -> False
+direct   fail Move the green plush to the left -> False
+direct   fail move one white object from the right heap to the left, then get the blue-white object and fold it on top of the left heap -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   fail Move the yellow mug forward -> False
+direct   fail Move the cup to the right -> False
+direct   ok    -> False
+direct   fail Close the drawer -> False
+direct   fail  -> False
+direct   ok    -> False
+direct   fail  -> False
+direct   fail Turn the tap nozzle from the right to the middle then open the tap -> False
+direct   ok    -> False
+direct   ok    -> False
+direct   fail  -> False
+direct   fail  -> True
+direct   ok    -> False
+direct   ok    -> False
+direct   fail  -> False
+direct   fail Pick up one small bottle from the container and put it on the table. -> False
+direct   fail  -> False
+direct   fail Put the yellow cube inside the blue cup -> False
+direct   fail Move the pot to the top left corner of the table -> False
+direct   fail Move the faucet to the center of the sink -> False
+direct   fail  -> False
+direct   fail  -> False
+direct   fail Get the marker from the table and place it in the colorless cup -> False
+direct   fail Pick the two bottles on the stove and place them on the counter, then pick the cooking stick from the pot and place it on the stove -> False
+direct   ok   Take the blocks out of the gift disappointed -> True
+direct   fail  -> False
+grounded fail Put the marker in the pot -> False
+grounded fail Put the candy bar on the left side of the first shelf -> False
+grounded fail Put one green sachet in the grey bowl. -> False
+grounded fail Place the pack of doritos inside the sink -> False
+grounded ok   Move the sharpie to the table -> True
+grounded fail  -> True
+grounded fail Take the pen out of the bowl and place it on the table -> False
+grounded ok    -> True
+grounded fail  -> False
+grounded fail  -> True
+grounded fail Move the pan to the right. -> False
+grounded ok   Move the glass to the second row in the dishwasher -> True
+grounded fail Pick up the lid from the table and put it on the pot -> False
+grounded fail Pick up the black object from the striped towel and place it on the white sheet of paper on the right -> False
+grounded ok    -> True
+grounded ok    -> True
+grounded ok    -> True
+grounded ok    -> True
+grounded ok    -> False
+grounded fail  -> False
+grounded fail Slide the black lid off -> False
+grounded fail Put the orange rubber duck into the pot -> False
+grounded ok   Use the duster to wipe the whiteboard -> True
+grounded fail Turn off the left light switch -> False
+grounded fail Put the tissues in the rubbish bin. -> False
+grounded fail Put the middle fork in the middle section of the white object -> False
+grounded fail Put the  cable in the storage box -> False
+grounded fail Put the bread in the toaster -> False
+grounded fail Put the white book on top of the tissue box. -> False
+grounded fail  -> False
+grounded fail  -> False
+grounded fail  -> False
+grounded ok    -> True
+grounded ok    -> True
+grounded fail Move the vaseline closer to the mirror -> False
+grounded fail Put the towel on the bottle to the right -> False
+grounded ok    -> True
+grounded ok    -> True
+grounded fail  -> False
+grounded fail Take two folded white cloths out of the white box on the left -> False
+grounded fail Put the objects on the table into the cardboard box -> False
+grounded ok    -> False
+grounded ok    -> True
+grounded fail  -> False
+grounded ok    -> True
+grounded fail  -> False
+grounded fail  -> False
+grounded fail  -> True
+grounded fail  -> True
+grounded fail  -> True
+grounded fail Put the towel on the table into the box -> False
+grounded fail  -> False
+grounded fail Turn the tap on and off and put the spoon in the dishes tray -> False
+grounded fail Pick up the computer mouse and put it in the microwave -> False
+grounded fail Put the marker inside the cup -> False
+grounded fail  -> True
+grounded fail Pick up the white towel and put it in the basket , pick up the marker and put it in the cup, then, pick up the yellow towel and put it in the basket, and finally pick up the masking tape and put it in the cup -> False
+grounded fail Press a button on the keyboard -> False
+grounded ok    -> True
+grounded ok    -> False
+grounded fail Put the green block in the bowl -> False
+grounded ok    -> False
+grounded ok    -> True
+grounded ok    -> True
+grounded ok    -> True
+grounded ok    -> False
+grounded fail Put the orange toy into the wooden box -> False
+grounded ok    -> False
+grounded fail Take the lid off the smaller pot -> False
+grounded fail Move the orange objects from the pullout table to the desk -> False
+grounded fail Move the green plush to the left -> False
+grounded fail move one white object from the right heap to the left, then get the blue-white object and fold it on top of the left heap -> False
+grounded fail  -> False
+grounded fail  -> False
+grounded fail Move the yellow mug forward -> False
+grounded fail Move the cup to the right -> False
+grounded fail  -> True
+grounded fail Close the drawer -> False
+grounded ok    -> True
+grounded ok    -> False
+grounded ok    -> True
+grounded fail Turn the tap nozzle from the right to the middle then open the tap -> False
+grounded ok    -> False
+grounded fail  -> True
+grounded fail  -> False
+grounded fail  -> True
+grounded ok    -> False
+grounded fail  -> True
+grounded fail  -> False
+grounded fail Pick up one small bottle from the container and put it on the table. -> False
+grounded fail  -> False
+grounded fail Put the yellow cube inside the blue cup -> False
+grounded fail Move the pot to the top left corner of the table -> False
+grounded fail Move the faucet to the center of the sink -> False
+grounded ok    -> True
+grounded ok    -> True
+grounded fail Get the marker from the table and place it in the colorless cup -> False
+grounded fail Pick the two bottles on the stove and place them on the counter, then pick the cooking stick from the pot and place it on the stove -> False
+grounded fail Take the blocks out of the gift disappointed -> False
+grounded fail  -> False
+{
+  "sim_classical": {
+    "correct": 16,
+    "total": 16,
+    "accuracy": 1.0
+  },
+  "model": "qwen2.5vl:7b",
+  "sim_direct": {
+    "correct": 12,
+    "total": 16,
+    "accuracy": 0.75
+  },
+  "sim_grounded": {
+    "correct": 14,
+    "total": 16,
+    "accuracy": 0.875
+  },
+  "droid_frames": {
+    "fetched": 100,
+    "success": 81,
+    "failure": 19
+  },
+  "droid_direct": {
+    "correct": 24,
+    "total": 100,
+    "accuracy": 0.24
+  },
+  "droid_grounded": {
+    "correct": 31,
+    "total": 100,
+    "accuracy": 0.31
+  }
+}

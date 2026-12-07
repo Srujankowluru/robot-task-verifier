@@ -1,0 +1,122 @@
+{
+  "checker": "classical",
+  "correct": 16,
+  "total": 16,
+  "accuracy": 1.0,
+  "rows": [
+    {
+      "path": "data/sim/00-red-in-blue.png",
+      "label": true,
+      "verdict": true,
+      "hit": true
+    },
+    {
+      "path": "data/sim/01-red-out-blue.png",
+      "label": false,
+      "verdict": false,
+      "hit": true
+    },
+    {
+      "path": "data/sim/02-red-wrong-blue.png",
+      "label": false,
+      "verdict": false,
+      "hit": true
+    },
+    {
+      "path": "data/sim/03-red-missing-blue.png",
+      "label": false,
+      "verdict": false,
+      "hit": true
+    },
+    {
+      "path": "data/sim/04-red-in-green.png",
+      "label": true,
+      "verdict": true,
+      "hit": true
+    },
+    {
+      "path": "data/sim/05-red-out-green.png",
+      "label": false,
+      "verdict": false,
+      "hit": true
+    },
+    {
+      "path": "data/sim/06-red-wrong-green.png",
+      "label": false,
+      "verdict": false,
+      "hit": true
+    },
+    {
+      "path": "data/sim/07-red-missing-green.png",
+      "label": false,
+      "verdict": false,
+      "hit": true
+    },
+    {
+      "path": "data/sim/08-yellow-in-blue.png",
+      "label": true,
+      "verdict": true,
+      "hit": true
+    },
+    {
+      "path": "data/sim/09-yellow-out-blue.png",
+      "label": false,
+      "verdict": false,
+      "hit": true
+    },
+    {
+      "path": "data/sim/10-yellow-wrong-blue.png",
+      "label": false,
+      "verdict": false,
+      "hit": true
+    },
+    {
+      "path": "data/sim/11-yellow-missing-blue.png",
+      "label": false,
+      "verdict": false,
+      "hit": true
+    },
+    {
+      "path": "data/sim/12-yellow-in-green.png",
+      "label": true,
+      "verdict": true,
+      "hit": true
+    },
+    {
+      "path": "data/sim/13-yellow-out-green.png",
+      "label": false,
+      "verdict": false,
+      "hit": true
+    },
+    {
+      "path": "data/sim/14-yellow-wrong-green.png",
+      "label": false,
+      "verdict": false,
+      "hit": true
+    },
+    {
+      "path": "data/sim/15-yellow-missing-green.png",
+      "label": false,
+      "verdict": false,
+      "hit": true
+    }
+  ],
+  "metrics": {
+    "examples": 16,
+    "true_positive": 4,
+    "true_negative": 12,
+    "false_positive": 0,
+    "false_negative": 0,
+    "uncertain": 0,
+    "errors": 0,
+    "accuracy_on_decisions": 1.0,
+    "accuracy_counting_uncertain_wrong": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "note": "Rescore of the original 16 files. Images were not regenerated.",
+  "date": "2026-12-05T16:13:04.507442+00:00",
+  "base_commit": "4064376ce8d637750762f03fc6f8ba8c7c1ac67e",
+  "code": "uncommitted phase 5 changes on top of that commit"
+}

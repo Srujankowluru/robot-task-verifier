@@ -1,0 +1,220 @@
+{
+  "dataset": "manually reviewed DROID frames; not the reward-labelled 100",
+  "model": "qwen2.5vl:7b",
+  "image_size": "320x180 RGB",
+  "prompt": "This is the last exterior camera frame of a robot manipulation episode. complete is true only if the instruction has been carried out in the image.",
+  "skipped_uncertain_labels": [
+    {
+      "path": "data/droid/frames/episode-0011.jpg",
+      "instruction": "Move the glass to the second row in the dishwasher",
+      "reward_label": true,
+      "visible_complete": null,
+      "criterion": "A glass would have to be visibly sitting in the second rack row. This frame does not show that clearly."
+    },
+    {
+      "path": "data/droid/frames/episode-0077.jpg",
+      "instruction": "Close the drawer",
+      "reward_label": true,
+      "visible_complete": null,
+      "criterion": "The frame does not show a drawer, so the task cannot be judged from this image."
+    }
+  ],
+  "direct": {
+    "metrics": {
+      "examples": 6,
+      "true_positive": 1,
+      "true_negative": 3,
+      "false_positive": 0,
+      "false_negative": 2,
+      "uncertain": 0,
+      "errors": 0,
+      "accuracy_on_decisions": 0.6667,
+      "accuracy_counting_uncertain_wrong": 0.6667,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+    },
+    "rows": [
+      {
+        "path": "data/droid/frames/episode-0000.jpg",
+        "instruction": "Put the marker in the pot",
+        "reward_label": true,
+        "label": false,
+        "visual_criterion": "A marker is visibly inside the metal pot. The pot is visible and no marker is in it.",
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 2101.9,
+        "raw": "{\"complete\": false, \"reason\": \"The image shows a robot arm in the process of placing a marker into a pot, but the action is not yet completed as the marker is still in the robot's gripper and not yet inside the pot.\"}",
+        "description": null
+      },
+      {
+        "path": "data/droid/frames/episode-0004.jpg",
+        "instruction": "Move the sharpie to the table",
+        "reward_label": true,
+        "label": true,
+        "visual_criterion": "The pen is lying on the tabletop.",
+        "verdict": false,
+        "hit": false,
+        "error": null,
+        "latency_ms": 2173.6,
+        "raw": "{\"complete\": false, \"reason\": \"The image shows a robotic arm in the process of picking up a sharpie, but the sharpie is not yet on the table. The arm is in the motion of transferring the sharpie, but it has not yet completed the action.\"}",
+        "description": null
+      },
+      {
+        "path": "data/droid/frames/episode-0006.jpg",
+        "instruction": "Take the pen out of the bowl and place it on the table",
+        "reward_label": true,
+        "label": true,
+        "visual_criterion": "The pen is on the table and not inside the bowl.",
+        "verdict": false,
+        "hit": false,
+        "error": null,
+        "latency_ms": 1745.3,
+        "raw": "{\"complete\": false, \"reason\": \"The pen is still inside the bowl, and there is no indication that it has been removed and placed on the table.\"}",
+        "description": null
+      },
+      {
+        "path": "data/droid/frames/episode-0020.jpg",
+        "instruction": "Slide the black lid off",
+        "reward_label": true,
+        "label": true,
+        "visual_criterion": "The black lid is separated from the cup and lying on the table.",
+        "verdict": true,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1938.2,
+        "raw": "{\"complete\": true, \"reason\": \"The black lid is visible on the table, and it appears to be the last exterior camera frame of a robot manipulation episode, indicating that the instruction has been carried out.\"}",
+        "description": null
+      },
+      {
+        "path": "data/droid/frames/episode-0060.jpg",
+        "instruction": "Put the green block in the bowl",
+        "reward_label": true,
+        "label": false,
+        "visual_criterion": "A green block is visibly inside the bowl. The bowl is empty.",
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1611.8,
+        "raw": "{\"complete\": false, \"reason\": \"There is no green block visible in the image, and the bowl is empty.\"}",
+        "description": null
+      },
+      {
+        "path": "data/droid/frames/episode-0091.jpg",
+        "instruction": "Put the yellow cube inside the blue cup",
+        "reward_label": true,
+        "label": false,
+        "visual_criterion": "The yellow cube is inside the blue cup. It is on the table beside the cup.",
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1935.0,
+        "raw": "{\"complete\": false, \"reason\": \"The yellow cube is on the table, and the blue cup is also on the table. There is no indication that the yellow cube has been placed inside the blue cup.\"}",
+        "description": null
+      }
+    ]
+  },
+  "grounded": {
+    "metrics": {
+      "examples": 6,
+      "true_positive": 0,
+      "true_negative": 3,
+      "false_positive": 0,
+      "false_negative": 3,
+      "uncertain": 0,
+      "errors": 0,
+      "accuracy_on_decisions": 0.5,
+      "accuracy_counting_uncertain_wrong": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "rows": [
+      {
+        "path": "data/droid/frames/episode-0000.jpg",
+        "instruction": "Put the marker in the pot",
+        "reward_label": true,
+        "label": false,
+        "visual_criterion": "A marker is visibly inside the metal pot. The pot is visible and no marker is in it.",
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 5516.7,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"wooden table\", \"place\": \"center\"}, {\"name\": \"metal bucket\", \"place\": \"on table\"}, {\"name\": \"black gloves\", \"place\": \"top right\"}, {\"name\": \"black chair\", \"place\": \"left\"}, {\"name\": \"white floor\", \"place\": \"left\"}, {\"name\": \"black table\", \"place\": \"left\"}, {\"name\": \"black table\", \"place\": \"right\"}, {\"name\": \"black table\", \"place\": \"top\"}, {\"name\": \"black table\", \"place\": \"top left\"}, {\"name\": \"black table\", \"place\": \"top right\"}, {\"name\": \"black table\", \"place\": \"bottom rig"
+      },
+      {
+        "path": "data/droid/frames/episode-0004.jpg",
+        "instruction": "Move the sharpie to the table",
+        "reward_label": true,
+        "label": true,
+        "visual_criterion": "The pen is lying on the tabletop.",
+        "verdict": false,
+        "hit": false,
+        "error": null,
+        "latency_ms": 1083.2,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"robot arm\", \"place\": \"left side of the image\"}, {\"name\": \"mug\", \"place\": \"on the table\"}, {\"name\": \"pen\", \"place\": \"on the table\"}]}"
+      },
+      {
+        "path": "data/droid/frames/episode-0006.jpg",
+        "instruction": "Take the pen out of the bowl and place it on the table",
+        "reward_label": true,
+        "label": true,
+        "visual_criterion": "The pen is on the table and not inside the bowl.",
+        "verdict": false,
+        "hit": false,
+        "error": null,
+        "latency_ms": 5502.9,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"white bowl\", \"place\": \"on the table\"}, {\"name\": \"pen\", \"place\": \"on the table\"}, {\"name\": \"orange mat\", \"place\": \"on the floor\"}, {\"name\": \"black chair\", \"place\": \"on the floor\"}, {\"name\": \"black chair\", \"place\": \"on the floor\"}, {\"name\": \"black chair\", \"place\": \"on the floor\"}, {\"name\": \"black chair\", \"place\": \"on the floor\"}, {\"name\": \"black chair\", \"place\": \"on the floor\"}, {\"name\": \"black chair\", \"place\": \"on the floor\"}, {\"name\": \"black chair\", \"place\": \"on the floor\""
+      },
+      {
+        "path": "data/droid/frames/episode-0020.jpg",
+        "instruction": "Slide the black lid off",
+        "reward_label": true,
+        "label": true,
+        "visual_criterion": "The black lid is separated from the cup and lying on the table.",
+        "verdict": false,
+        "hit": false,
+        "error": null,
+        "latency_ms": 3276.6,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"robotic arm\", \"place\": \"on the right side of the table\"}, {\"name\": \"white table\", \"place\": \"in the middle of the room\"}, {\"name\": \"black chairs\", \"place\": \"around the table\"}, {\"name\": \"person\", \"place\": \"sitting at the table\"}, {\"name\": \"orange carpet\", \"place\": \"on the floor\"}, {\"name\": \"black carpet\", \"place\": \"on the floor\"}, {\"name\": \"orange and black chair\", \"place\": \"in the background\"}, {\"name\": \"orange and black chair\", \"place\": \"in the background\"}, {\"name\": \"ora"
+      },
+      {
+        "path": "data/droid/frames/episode-0060.jpg",
+        "instruction": "Put the green block in the bowl",
+        "reward_label": true,
+        "label": false,
+        "visual_criterion": "A green block is visibly inside the bowl. The bowl is empty.",
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 591.2,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"black bowl\", \"place\": \"on the wooden table\"}]}"
+      },
+      {
+        "path": "data/droid/frames/episode-0091.jpg",
+        "instruction": "Put the yellow cube inside the blue cup",
+        "reward_label": true,
+        "label": false,
+        "visual_criterion": "The yellow cube is inside the blue cup. It is on the table beside the cup.",
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 2681.7,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"table\", \"place\": \"in the foreground\"}, {\"name\": \"cup\", \"place\": \"on the table\"}, {\"name\": \"cube\", \"place\": \"on the table\"}, {\"name\": \"chair\", \"place\": \"behind the table\"}, {\"name\": \"person\", \"place\": \"sitting in the chair\"}, {\"name\": \"lamp\", \"place\": \"above the table\"}, {\"name\": \"wall\", \"place\": \"behind the table\"}, {\"name\": \"door\", \"place\": \"on the left side of the image\"}, {\"name\": \"cable\", \"place\": \"on the wall\"}]}"
+      }
+    ]
+  },
+  "wall_s": 30.2,
+  "gpu_after": "NVIDIA RTX PRO 2000 Blackwell Generation Laptop GPU, 6574 MiB, 8151 MiB",
+  "note": "visible_complete null means the frame does not show enough to judge. Those rows are not scored.",
+  "date": "2026-12-05T16:14:08.596628+00:00",
+  "base_commit": "4064376ce8d637750762f03fc6f8ba8c7c1ac67e",
+  "code": "uncommitted phase 5 changes on top of that commit"
+}

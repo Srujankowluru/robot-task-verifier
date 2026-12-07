@@ -1,0 +1,1229 @@
+{
+  "model": "qwen2.5vl:7b",
+  "parameter_size": "8.3B",
+  "quantization": "Q4_K_M",
+  "digest": null,
+  "sequences": 24,
+  "frames_per_sequence": 3,
+  "image_size": "320x240",
+  "methods": {
+    "final": {
+      "checker": "final",
+      "metrics": {
+        "examples": 24,
+        "correct": 12,
+        "accuracy": 0.5,
+        "precision_success": null,
+        "recall_success": 0.0,
+        "f1_success": null,
+        "uncertain_rate": 0.0,
+        "coverage": 1.0,
+        "false_success": 0,
+        "false_success_rate": 0.0,
+        "confusion": {
+          "success": {
+            "success": 0,
+            "failure": 8,
+            "uncertain": 0
+          },
+          "failure": {
+            "success": 0,
+            "failure": 12,
+            "uncertain": 0
+          },
+          "uncertain": {
+            "success": 0,
+            "failure": 4,
+            "uncertain": 0
+          }
+        }
+      },
+      "rows": [
+        {
+          "name": "s01-red-enters-blue",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "success",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 4667.8,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The image shows two separate squares, one blue with a red circle and one green. There is no red block to put in the blue bin as described in the instruction.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s02-red-stays-blue",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "success",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 961.6,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The image shows two separate squares, one blue with a red circle and one green. There is no red block to put in the blue bin as described in the instruction. The instruction is not applicable to the given image.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s03-red-enters-green",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 1779.4,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"There are no red blocks or blue bins in the image. The image contains a blue square and a green square with a red circle in the center.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s04-red-leaves-blue",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 2200.3,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"There is no red block in the image. The image contains a red circle, a blue square, and a green square. The instruction 'Put the red block in the blue bin' cannot be completed as there is no red block to put in the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s05-red-decoy-stays-out",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 1688.7,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The red block is not in the blue bin. It is located in the blue square, but not in the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s06-red-wrong-then-right",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "success",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 1007.3,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The image shows two separate squares, one blue with a red circle and one green. There is no red block to put in the blue bin as described in the instruction. The instruction is not applicable to the given image.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s07-red-then-covered",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "uncertain",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 1682.2,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The image contains two squares, one gray and one green, but there are no red blocks or blue bins present.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s08-red-absent",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 1834.9,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"There are no red blocks or bins in the image. The image contains two squares, one blue and one green, but no red blocks or bins are present.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s09-red-in-yellow-moves",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "success",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 2416.7,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The instruction 'Put the red block in the blue bin' is not applicable because there is no red block in the image. The image contains a blue square with a red circle inside it, a green square, and a yellow circle. The instruction seems to be a hypothetical scenario and not based on the actual content of the image.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s10-yellow-in-red-out",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 2192.7,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"There is no red block in the image. The image contains a red circle, a blue square with a yellow circle, and a green square. The instruction to put the red block in the blue bin cannot be completed as there is no red block to move.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s11-red-in-then-out",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 1151.2,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"There is no red block in the image. The image contains a red circle, a blue square, and a green square. The instruction 'Put the red block in the blue bin' cannot be completed because there is no red block to put in the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s12-two-red-static",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "uncertain",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 1801.7,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The red block is not in the blue bin. The red block is in the blue square, and the blue bin is not present in the image.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h01-yellow-enters-green",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "success",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 1974.5,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The instruction is to put the yellow block in the green bin. However, the image shows a yellow circle on a green square, not a yellow block. Therefore, the instruction is not yet finished.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h02-yellow-stays-green",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "success",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 1046.6,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The instruction is to put the yellow block in the green bin. In the image, there is a yellow circle on the green square, but there is no yellow block to put in the green bin. Therefore, the instruction is not yet finished.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h03-yellow-enters-blue",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 2048.2,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The instruction is to put the yellow block in the green bin. In the image, the yellow block is in the blue square, and there is no green bin present. Therefore, the instruction is not yet finished.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h04-yellow-leaves-green",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 1933.4,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"There is no yellow block in the image. The image contains a blue square, a green square, and a yellow circle, but no yellow block to put in the green bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h05-yellow-decoy-stays-out",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 1730.2,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The yellow block is not in the green bin. It is located above the green bin and to the right of the blue block.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h06-yellow-wrong-then-right",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "success",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 1086.5,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The instruction is to put the yellow block in the green bin. In the image, there is a yellow circle on the green square, but there is no yellow block to put in the green bin. Therefore, the instruction is not yet finished.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h07-yellow-then-covered",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "uncertain",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 1685.7,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The image contains two squares, one blue and one gray, but there are no yellow blocks or green bins present.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h08-yellow-absent",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 697.8,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"There are no yellow blocks or green bins in the image. The image only contains two squares, one blue and one green.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h09-yellow-in-red-moves",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "success",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 2044.2,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The instruction is to put the yellow block in the green bin. In the image, the yellow block is not in the green bin; it is inside the green square. Therefore, the instruction is not yet finished.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h10-red-in-yellow-out",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 1757.3,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"There is no yellow block in the image. The instruction cannot be completed as there is no yellow block to put in the green bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h11-yellow-in-then-out",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 860.1,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"There is no yellow block in the image. The image contains a blue square, a green square, and a yellow circle, but no yellow block to put in the green bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h12-two-yellow-static",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "uncertain",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 1594.4,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"complete\": false, \"reason\": \"The yellow block is not in the green bin. It is above the green bin.\"}",
+          "frames": 3
+        }
+      ],
+      "by_split": {
+        "dev": {
+          "examples": 12,
+          "correct": 6,
+          "accuracy": 0.5,
+          "precision_success": null,
+          "recall_success": 0.0,
+          "f1_success": null,
+          "uncertain_rate": 0.0,
+          "coverage": 1.0,
+          "false_success": 0,
+          "false_success_rate": 0.0,
+          "confusion": {
+            "success": {
+              "success": 0,
+              "failure": 4,
+              "uncertain": 0
+            },
+            "failure": {
+              "success": 0,
+              "failure": 6,
+              "uncertain": 0
+            },
+            "uncertain": {
+              "success": 0,
+              "failure": 2,
+              "uncertain": 0
+            }
+          }
+        },
+        "heldout": {
+          "examples": 12,
+          "correct": 6,
+          "accuracy": 0.5,
+          "precision_success": null,
+          "recall_success": 0.0,
+          "f1_success": null,
+          "uncertain_rate": 0.0,
+          "coverage": 1.0,
+          "false_success": 0,
+          "false_success_rate": 0.0,
+          "confusion": {
+            "success": {
+              "success": 0,
+              "failure": 4,
+              "uncertain": 0
+            },
+            "failure": {
+              "success": 0,
+              "failure": 6,
+              "uncertain": 0
+            },
+            "uncertain": {
+              "success": 0,
+              "failure": 2,
+              "uncertain": 0
+            }
+          }
+        }
+      }
+    },
+    "multi": {
+      "checker": "multi",
+      "metrics": {
+        "examples": 24,
+        "correct": 10,
+        "accuracy": 0.4167,
+        "precision_success": 0.3636,
+        "recall_success": 1.0,
+        "f1_success": 0.5333,
+        "uncertain_rate": 0.0,
+        "coverage": 1.0,
+        "false_success": 14,
+        "false_success_rate": 0.5833,
+        "confusion": {
+          "success": {
+            "success": 8,
+            "failure": 0,
+            "uncertain": 0
+          },
+          "failure": {
+            "success": 10,
+            "failure": 2,
+            "uncertain": 0
+          },
+          "uncertain": {
+            "success": 4,
+            "failure": 0,
+            "uncertain": 0
+          }
+        }
+      },
+      "rows": [
+        {
+          "name": "s01-red-enters-blue",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 2780.3,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is placed inside the blue bin, fulfilling the instruction.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s02-red-stays-blue",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 3017.3,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is placed in the blue bin, and the small mark inside the bin is visible in the latest frame.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s03-red-enters-green",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 1902.1,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is placed in the blue bin, and the green bin is empty, indicating the task is complete.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s04-red-leaves-blue",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 2879.5,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is placed inside the blue bin in the latest frame, fulfilling the instruction.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s05-red-decoy-stays-out",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 3040.8,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is placed in the blue bin, and the small red mark inside the bin remains visible in the latest frame.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s06-red-wrong-then-right",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 3034.5,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is placed in the blue bin, and the small mark inside the bin remains from the previous frame.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s07-red-then-covered",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "uncertain",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 1826.6,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is placed inside the blue bin in the latest frame, fulfilling the instruction.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s08-red-absent",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 2920.5,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The red block is not present in any of the frames, and the blue bin is empty.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s09-red-in-yellow-moves",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 3078.7,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is placed in the blue bin, and the yellow block remains in the green bin, indicating the task is complete.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s10-yellow-in-red-out",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 3107.2,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is placed in the blue bin, and the yellow circle, which was already inside the blue bin, remains in the bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s11-red-in-then-out",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 1924.4,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is placed in the blue bin, and the small mark inside the bin remains visible in the latest frame.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s12-two-red-static",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "uncertain",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 3044.2,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is placed in the blue bin, and the small red mark inside the bin is visible in the latest frame.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h01-yellow-enters-green",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 3215.5,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is placed in the green bin, and the earlier frames show the block moving from above the blue square to the green square, indicating the task is complete.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h02-yellow-stays-green",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 2889.0,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is in the green bin, and the placement remains consistent across the frames.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h03-yellow-enters-blue",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 1967.7,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is placed in the green bin, and the blue block is in the blue bin, indicating the task is complete.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h04-yellow-leaves-green",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 3076.1,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is placed in the green bin, and the earlier frames show the yellow block being moved from the top to the green bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h05-yellow-decoy-stays-out",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 3005.7,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is in the green bin, and the small yellow mark inside the bin is visible in the latest frame.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h06-yellow-wrong-then-right",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 3118.7,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is placed in the green bin, and the earlier frames show the yellow block moving from the blue bin to the green bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h07-yellow-then-covered",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "uncertain",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 2139.0,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is placed in the green bin, and the earlier frames show the yellow block being moved from the top to the green bin, indicating the task is completed.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h08-yellow-absent",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 774.8,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The yellow block is not present in any of the frames, and the green bin is empty in the latest frame.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h09-yellow-in-red-moves",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 3059.8,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is placed in the green bin, and the red circle remains inside the blue bin, indicating the task is complete.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h10-red-in-yellow-out",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 2984.4,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is placed in the green bin, and the red mark inside the bin indicates the target location.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h11-yellow-in-then-out",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 2021.4,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is placed in the green bin, and the earlier frames show the yellow block moving from the green square to the bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h12-two-yellow-static",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "uncertain",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 2997.0,
+          "calls": 1,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is in the green bin, and the small mark inside the bin is visible in the latest frame.\"}",
+          "frames": 3
+        }
+      ],
+      "by_split": {
+        "dev": {
+          "examples": 12,
+          "correct": 5,
+          "accuracy": 0.4167,
+          "precision_success": 0.3636,
+          "recall_success": 1.0,
+          "f1_success": 0.5333,
+          "uncertain_rate": 0.0,
+          "coverage": 1.0,
+          "false_success": 7,
+          "false_success_rate": 0.5833,
+          "confusion": {
+            "success": {
+              "success": 4,
+              "failure": 0,
+              "uncertain": 0
+            },
+            "failure": {
+              "success": 5,
+              "failure": 1,
+              "uncertain": 0
+            },
+            "uncertain": {
+              "success": 2,
+              "failure": 0,
+              "uncertain": 0
+            }
+          }
+        },
+        "heldout": {
+          "examples": 12,
+          "correct": 5,
+          "accuracy": 0.4167,
+          "precision_success": 0.3636,
+          "recall_success": 1.0,
+          "f1_success": 0.5333,
+          "uncertain_rate": 0.0,
+          "coverage": 1.0,
+          "false_success": 7,
+          "false_success_rate": 0.5833,
+          "confusion": {
+            "success": {
+              "success": 4,
+              "failure": 0,
+              "uncertain": 0
+            },
+            "failure": {
+              "success": 5,
+              "failure": 1,
+              "uncertain": 0
+            },
+            "uncertain": {
+              "success": 2,
+              "failure": 0,
+              "uncertain": 0
+            }
+          }
+        }
+      }
+    },
+    "multi-grounded": {
+      "checker": "multi-grounded",
+      "metrics": {
+        "examples": 24,
+        "correct": 18,
+        "accuracy": 0.75,
+        "precision_success": 0.75,
+        "recall_success": 0.75,
+        "f1_success": 0.75,
+        "uncertain_rate": 0.0,
+        "coverage": 1.0,
+        "false_success": 2,
+        "false_success_rate": 0.0833,
+        "confusion": {
+          "success": {
+            "success": 6,
+            "failure": 2,
+            "uncertain": 0
+          },
+          "failure": {
+            "success": 0,
+            "failure": 12,
+            "uncertain": 0
+          },
+          "uncertain": {
+            "success": 2,
+            "failure": 2,
+            "uncertain": 0
+          }
+        }
+      },
+      "rows": [
+        {
+          "name": "s01-red-enters-blue",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 2038.3,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is now inside the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s02-red-stays-blue",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 2014.1,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is in the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s03-red-enters-green",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 2104.5,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The red block is in the green bin, not the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s04-red-leaves-blue",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 2064.9,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The red block is not in the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s05-red-decoy-stays-out",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 1528.2,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The red circle is above the blue square and the green square is to the right of the blue square.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s06-red-wrong-then-right",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 3125.3,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is now in the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s07-red-then-covered",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "uncertain",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 2025.0,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The red block is now in the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s08-red-absent",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 1028.2,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"There is no red block or blue bin in the image.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s09-red-in-yellow-moves",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "success",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 911.3,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The red block is not in the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s10-yellow-in-red-out",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 3107.4,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The red block is not in the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s11-red-in-then-out",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 2016.0,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The red block is not in the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "s12-two-red-static",
+          "split": "dev",
+          "instruction": "Put the red block in the blue bin.",
+          "label": "uncertain",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 921.1,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The red block is not in the blue bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h01-yellow-enters-green",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 2011.0,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is now in the green bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h02-yellow-stays-green",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "success",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 2081.1,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The yellow block is not in the green bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h03-yellow-enters-blue",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 2024.7,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The yellow block is not in the green bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h04-yellow-leaves-green",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 2048.4,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The yellow block is not in the green bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h05-yellow-decoy-stays-out",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 1169.9,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The yellow block is not in the green bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h06-yellow-wrong-then-right",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 3176.5,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is in the green bin in the latest frame.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h07-yellow-then-covered",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "uncertain",
+          "verdict": "success",
+          "hit": false,
+          "latency_ms": 2092.8,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow block is in the green bin in the latest frame.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h08-yellow-absent",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 998.3,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"There is no yellow block or green bin in the image.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h09-yellow-in-red-moves",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "success",
+          "verdict": "success",
+          "hit": true,
+          "latency_ms": 1500.5,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"success\", \"reason\": \"The yellow circle is now in the green square, fulfilling the instruction.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h10-red-in-yellow-out",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 3111.7,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The yellow block is not in the green bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h11-yellow-in-then-out",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "failure",
+          "verdict": "failure",
+          "hit": true,
+          "latency_ms": 2027.4,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The yellow block is not in the green bin.\"}",
+          "frames": 3
+        },
+        {
+          "name": "h12-two-yellow-static",
+          "split": "heldout",
+          "instruction": "Put the yellow block in the green bin.",
+          "label": "uncertain",
+          "verdict": "failure",
+          "hit": false,
+          "latency_ms": 912.7,
+          "calls": 2,
+          "error": null,
+          "raw": "{\"verdict\": \"failure\", \"reason\": \"The yellow block is not in the green bin.\"}",
+          "frames": 3
+        }
+      ],
+      "by_split": {
+        "dev": {
+          "examples": 12,
+          "correct": 9,
+          "accuracy": 0.75,
+          "precision_success": 0.75,
+          "recall_success": 0.75,
+          "f1_success": 0.75,
+          "uncertain_rate": 0.0,
+          "coverage": 1.0,
+          "false_success": 1,
+          "false_success_rate": 0.0833,
+          "confusion": {
+            "success": {
+              "success": 3,
+              "failure": 1,
+              "uncertain": 0
+            },
+            "failure": {
+              "success": 0,
+              "failure": 6,
+              "uncertain": 0
+            },
+            "uncertain": {
+              "success": 1,
+              "failure": 1,
+              "uncertain": 0
+            }
+          }
+        },
+        "heldout": {
+          "examples": 12,
+          "correct": 9,
+          "accuracy": 0.75,
+          "precision_success": 0.75,
+          "recall_success": 0.75,
+          "f1_success": 0.75,
+          "uncertain_rate": 0.0,
+          "coverage": 1.0,
+          "false_success": 1,
+          "false_success_rate": 0.0833,
+          "confusion": {
+            "success": {
+              "success": 3,
+              "failure": 1,
+              "uncertain": 0
+            },
+            "failure": {
+              "success": 0,
+              "failure": 6,
+              "uncertain": 0
+            },
+            "uncertain": {
+              "success": 1,
+              "failure": 1,
+              "uncertain": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

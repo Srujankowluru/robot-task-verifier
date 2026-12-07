@@ -1,0 +1,10 @@
+commit 4064376ce8d637750762f03fc6f8ba8c7c1ac67e
+verification.json sha256 770e40d9c21dc9c303aaec4dae2725e340517edecf79dfbe91f85aacf4d23546
+eval.log sha256 e5d5c1ed39c7be4b3a8e9c83ab557735d09ccf95c3555422a498989f9eabcc66
+copied 2026-12-05 byte-for-byte from results/verification.json and results/eval.log
+sim classical 16/16, direct 12/16 (TP 0 TN 12 FP 0 FN 4), grounded 14/16 (TP 2 TN 12 FP 0 FN 2)
+droid 100 frames, reward success 81, reward failure 19
+droid direct 24/100 (TP 6 TN 18 FP 1 FN 75)
+droid grounded 31/100 (TP 22 TN 9 FP 10 FN 59)
+image hashes are in SHA256.txt
+do not overwrite

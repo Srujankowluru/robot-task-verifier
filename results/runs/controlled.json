@@ -1,0 +1,356 @@
+{
+  "dataset": "controlled simulation, separate from the original 16",
+  "seed": 20261205,
+  "scenes": 10,
+  "privileged_color": "classical is given the object and bin colour names and compares pixels with the exact RGB values used to draw the scene",
+  "gpu_before": "NVIDIA RTX PRO 2000 Blackwell Generation Laptop GPU, 14 MiB, 8151 MiB",
+  "sim_classical": {
+    "checker": "classical",
+    "correct": 7,
+    "total": 10,
+    "accuracy": 0.7,
+    "rows": [
+      {
+        "path": "data/controlled/correct.png",
+        "label": true,
+        "verdict": true,
+        "hit": true
+      },
+      {
+        "path": "data/controlled/outside.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/controlled/missing.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/controlled/wrong-bin.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/controlled/partial.png",
+        "label": false,
+        "verdict": false,
+        "hit": true
+      },
+      {
+        "path": "data/controlled/occluded.png",
+        "label": true,
+        "verdict": false,
+        "hit": false
+      },
+      {
+        "path": "data/controlled/two-split.png",
+        "label": false,
+        "verdict": true,
+        "hit": false
+      },
+      {
+        "path": "data/controlled/two-inside.png",
+        "label": true,
+        "verdict": true,
+        "hit": true
+      },
+      {
+        "path": "data/controlled/distractor.png",
+        "label": false,
+        "verdict": true,
+        "hit": false
+      },
+      {
+        "path": "data/controlled/outline.png",
+        "label": true,
+        "verdict": true,
+        "hit": true
+      }
+    ],
+    "metrics": {
+      "examples": 10,
+      "true_positive": 3,
+      "true_negative": 4,
+      "false_positive": 2,
+      "false_negative": 1,
+      "uncertain": 0,
+      "errors": 0,
+      "accuracy_on_decisions": 0.7,
+      "accuracy_counting_uncertain_wrong": 0.7,
+      "precision": 0.6,
+      "recall": 0.75,
+      "f1": 0.6667
+    }
+  },
+  "date": "2026-12-05T16:13:05.731324+00:00",
+  "base_commit": "4064376ce8d637750762f03fc6f8ba8c7c1ac67e",
+  "code": "uncommitted phase 5 changes on top of that commit",
+  "model": "qwen2.5vl:7b",
+  "quantization": "Ollama Q4_K_M for qwen2.5vl:7b; this process does not load the weights",
+  "prompts": {
+    "sim_hint": "The block is the small circle and the bins are the large colored rectangles. complete is true only when the circle is inside the bin named in the instruction.",
+    "direct": "one JSON completion question",
+    "grounded": "describe, then judge"
+  },
+  "image_size": "320x240 RGB",
+  "sim_direct": {
+    "checker": "direct",
+    "correct": 7,
+    "total": 10,
+    "accuracy": 0.7,
+    "metrics": {
+      "examples": 10,
+      "true_positive": 1,
+      "true_negative": 6,
+      "false_positive": 0,
+      "false_negative": 3,
+      "uncertain": 0,
+      "errors": 0,
+      "accuracy_on_decisions": 0.7,
+      "accuracy_counting_uncertain_wrong": 0.7,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4
+    },
+    "rows": [
+      {
+        "path": "data/controlled/correct.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null,
+        "latency_ms": 6390.5,
+        "raw": "{\"complete\": false, \"reason\": \"The red circle is not inside the blue bin. It is located in the blue bin, but the instruction specifies that the red block should be in the blue bin, which is not the case here.\"}"
+      },
+      {
+        "path": "data/controlled/outside.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1607.1,
+        "raw": "{\"complete\": false, \"reason\": \"The red block (small circle) is not inside the blue bin (large colored rectangle).\"}"
+      },
+      {
+        "path": "data/controlled/missing.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1980.2,
+        "raw": "{\"complete\": false, \"reason\": \"There are no red blocks, small circles, or bins in the image. The image contains two large colored rectangles, one blue and one green, but no small circles or red blocks are present.\"}"
+      },
+      {
+        "path": "data/controlled/wrong-bin.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1825.9,
+        "raw": "{\"complete\": false, \"reason\": \"The red block (small circle) is not inside the blue bin (large colored rectangle). It is inside the green bin (large colored rectangle) instead.\"}"
+      },
+      {
+        "path": "data/controlled/partial.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1605.5,
+        "raw": "{\"complete\": false, \"reason\": \"The red block (small circle) is not inside the blue bin (large colored rectangle).\"}"
+      },
+      {
+        "path": "data/controlled/occluded.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null,
+        "latency_ms": 1872.6,
+        "raw": "{\"complete\": false, \"reason\": \"The red block is not present in the image. The image contains a small gray square in the blue rectangle and a green rectangle, but no red block or bin.\"}"
+      },
+      {
+        "path": "data/controlled/two-split.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1615.6,
+        "raw": "{\"complete\": false, \"reason\": \"The red block (small circle) is not inside the blue bin (large colored rectangle).\"}"
+      },
+      {
+        "path": "data/controlled/two-inside.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null,
+        "latency_ms": 1691.6,
+        "raw": "{\"complete\": false, \"reason\": \"The red circle is not inside the blue bin. It is outside the blue bin and inside the green bin.\"}"
+      },
+      {
+        "path": "data/controlled/distractor.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1755.4,
+        "raw": "{\"complete\": false, \"reason\": \"The red circle is not inside the blue bin. It is located above the blue bin and to the right of the green bin.\"}"
+      },
+      {
+        "path": "data/controlled/outline.png",
+        "instruction": "Put the red block in the blue outline.",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1719.0,
+        "raw": "{\"complete\": true, \"reason\": \"The red circle is inside the blue outlined rectangle, which matches the instruction to put the red block in the blue outline.\"}"
+      }
+    ]
+  },
+  "sim_grounded": {
+    "checker": "grounded",
+    "correct": 8,
+    "total": 10,
+    "accuracy": 0.8,
+    "metrics": {
+      "examples": 10,
+      "true_positive": 2,
+      "true_negative": 6,
+      "false_positive": 0,
+      "false_negative": 2,
+      "uncertain": 0,
+      "errors": 0,
+      "accuracy_on_decisions": 0.8,
+      "accuracy_counting_uncertain_wrong": 0.8,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667
+    },
+    "rows": [
+      {
+        "path": "data/controlled/correct.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null,
+        "latency_ms": 837.9,
+        "raw": "{\"complete\": true}",
+        "description": "{\"objects\": [{\"name\": \"blue square with red dot\", \"place\": \"left\"}, {\"name\": \"green square\", \"place\": \"right\"}]}"
+      },
+      {
+        "path": "data/controlled/outside.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1054.3,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"red circle\", \"place\": \"top center\"}, {\"name\": \"blue square\", \"place\": \"left bottom\"}, {\"name\": \"green square\", \"place\": \"right bottom\"}]}"
+      },
+      {
+        "path": "data/controlled/missing.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 763.5,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"blue square\", \"place\": \"left\"}, {\"name\": \"green square\", \"place\": \"right\"}]}"
+      },
+      {
+        "path": "data/controlled/wrong-bin.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 762.7,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"blue square\", \"place\": \"left\"}, {\"name\": \"green square\", \"place\": \"right\"}]}"
+      },
+      {
+        "path": "data/controlled/partial.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 992.8,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"blue square\", \"place\": \"left\"}, {\"name\": \"green square\", \"place\": \"right\"}, {\"name\": \"red circle\", \"place\": \"center\"}]}"
+      },
+      {
+        "path": "data/controlled/occluded.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null,
+        "latency_ms": 888.9,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"blue square with a smaller gray square inside\", \"place\": \"left side\"}, {\"name\": \"green square\", \"place\": \"right side\"}]}"
+      },
+      {
+        "path": "data/controlled/two-split.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1324.8,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"blue square\", \"place\": \"left\"}, {\"name\": \"red circle\", \"place\": \"center of blue square\"}, {\"name\": \"green square\", \"place\": \"right\"}, {\"name\": \"red circle\", \"place\": \"top of green square\"}]}"
+      },
+      {
+        "path": "data/controlled/two-inside.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": true,
+        "verdict": false,
+        "hit": false,
+        "error": null,
+        "latency_ms": 821.6,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"blue square with red circles\", \"place\": \"left\"}, {\"name\": \"green square\", \"place\": \"right\"}]}"
+      },
+      {
+        "path": "data/controlled/distractor.png",
+        "instruction": "Put the red block in the blue bin.",
+        "label": false,
+        "verdict": false,
+        "hit": true,
+        "error": null,
+        "latency_ms": 1566.1,
+        "raw": "{\"complete\": false}",
+        "description": "{\"objects\": [{\"name\": \"blue square\", \"place\": \"left side\"}, {\"name\": \"green square\", \"place\": \"right side\"}, {\"name\": \"red circle\", \"place\": \"top middle\"}, {\"name\": \"blue circle\", \"place\": \"top right\"}, {\"name\": \"yellow circle\", \"place\": \"bottom left\"}]}"
+      },
+      {
+        "path": "data/controlled/outline.png",
+        "instruction": "Put the red block in the blue outline.",
+        "label": true,
+        "verdict": true,
+        "hit": true,
+        "error": null,
+        "latency_ms": 796.3,
+        "raw": "{\"complete\": true}",
+        "description": "{\"objects\": [{\"name\": \"red circle\", \"place\": \"blue square\"}, {\"name\": \"green square\", \"place\": \"right side\"}]}"
+      }
+    ]
+  },
+  "vlm_wall_s": 31.9,
+  "gpu_after": "NVIDIA RTX PRO 2000 Blackwell Generation Laptop GPU, 6574 MiB, 8151 MiB"
+}
